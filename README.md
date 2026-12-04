@@ -12,3 +12,10 @@ Pour synchroniser ses fichiers avec ce qu'il y a déja on fait :
 git config --local alias.recup 'pull --ff-only origin main'
 
 Et ensuite quand on voudra récupérer les modifs on aura qu'a faire git recup
+
+
+
+Alexis :
+Je me suis arrêté à 3.4.2.3. def ecrire_json(donnees, nom)
+
+Je l'ai pas encore commencé

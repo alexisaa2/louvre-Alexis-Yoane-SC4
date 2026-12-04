@@ -1,6 +1,5 @@
 import time
 
-
 def titre():
     print("\n Paris, une nuit de mars. Quatre bijoux majeurs disparaissent de la Galerie d'Apollon du Louvre :\n ")
     time.sleep(4)
