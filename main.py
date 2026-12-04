@@ -1,4 +1,6 @@
 import time
+
+
 def titre():
     print("\n Paris, une nuit de mars. Quatre bijoux majeurs disparaissent de la Galerie d'Apollon du Louvre :\n ")
     time.sleep(4)
@@ -14,5 +16,14 @@ def titre():
     time.sleep(3)
 
 def main():
-    pass
-titre()
+    nom_saisi = None
+    while nom_saisi is None:
+        nom_saisi = input("Nom du lien : ")
+    detective = {
+        "nom": nom_saisi,
+        "chapitre": 1,
+        "score": 0,
+        "suspects_identifies": [],
+        "indices_trouves": []
+    }
+
