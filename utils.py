@@ -6,10 +6,11 @@ def chemin(nom):
     return fichier
 
 def charger_fichier(nom):
-    k=json.load(open(chemin(nom)))
+    with open(chemin(nom), "r", encoding="utf-8") as f:
+        k = json.load(f)
     return k
 
-def ecrire_json(donnees,nom):
+def ecrire_json(donnees, nom):
     with open(chemin(nom), "w", encoding="utf-8") as f:
         json.dump(donnees, f, ensure_ascii=False, indent=4)
 
