@@ -1,4 +1,5 @@
 import json
+import time
 
 def chemin(nom):
     fichier=f"data/{nom}"
@@ -13,10 +14,11 @@ def ecrire_json(donnees,nom):
         json.dump(donnees, f, ensure_ascii=False, indent=4)
 
 
- def noter_au_journal(message) :
-     dateheure = time.strftime("%d/%m/%Y %H:%M:%S")
-     ligne = f"{dateheure} {message}\n"
-     return ligne
+def noter_au_journal(message):
+    dateheure = time.strftime("%d/%m/%Y %H:%M:%S")
+    ligne = f"{dateheure} {message}\n"
+    with open(chemin("journal_enquete.txt"), "a", encoding="utf-8") as f:
+        f.write(ligne)
 
 def remplacer_rapport(contenu) :
     with open(chemin("rapport_final.txt"), "w", encoding="utf-8") as f:
